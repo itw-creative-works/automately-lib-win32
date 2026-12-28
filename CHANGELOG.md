@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-28
+
 ### Security
 
 - (no issue) - An install no longer brings `cmake-js` and `node-addon-api`, which only a build uses. With them go `request`, `form-data` and the old `tar`, the packages with the critical security warnings. The program inside is the same file.
