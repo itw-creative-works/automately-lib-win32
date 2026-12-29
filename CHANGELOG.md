@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-28
+
 ### Changed
 
 - (no issue) - The README says what the package is and how to install, use and test it.

@@ -1,6 +1,6 @@
 {
   "name": "automately-lib-win32",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "automately is an N-API module for desktop automation with node",
   "main": "index.js",
   "typings": "index.d.ts",
