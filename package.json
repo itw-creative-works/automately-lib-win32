@@ -59,16 +59,17 @@
   "preparePackage": {
     "input": "./src",
     "output": "./dist",
-    "replace": {}
+    "replace": {},
+    "type": "copy",
+    "hooks": {}
   },
   "dependencies": {
-    "bindings": "1.5.0",
-    "itwcw-package-analytics": "^1.0.4"
+    "bindings": "1.5.0"
   },
   "devDependencies": {
     "cmake-js": "6.1.0",
     "node-addon-api": "3.0.0",
-    "prepare-package": "^1.2.5",
+    "prepare-package": "^2.3.0",
     "workkit-core": "^0.128.0"
   }
 }

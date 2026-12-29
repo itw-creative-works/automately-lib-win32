@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- (no issue) - The README says what the package is and how to install, use and test it.
+- (no issue) - Built with `prepare-package` 2. The program inside is the same file.
+
+### Removed
+
+- (no issue) - The install counter `itwcw-package-analytics` is gone from the dependencies.
+
 ## [1.0.2] - 2026-12-28
 
 ### Security

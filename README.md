@@ -1,26 +1,34 @@
-## Building
+# automately-lib-win32
 
-Please ensure you have the required dependencies before installing:
+- The native part of [`automately`](https://github.com/itw-creative-works/automately) for Windows on x64.
+- To automate the mouse, keyboard or screen in an app, install `automately`. It brings this package and has the simpler calls.
 
-* Windows
-  * windows-build-tools npm package (`npm install --global --production windows-build-tools` from an elevated PowerShell or CMD.exe)
-* Mac
-  * Xcode Command Line Tools.
-* Linux
-  * cmake
-  * A C/C++ compiler like GCC.
-  * libxtst-dev and libpng++-dev (`sudo apt-get install libxtst-dev libpng++-dev`).
+## Install
 
-### Release build
-
+```shell
+npm install automately-lib-win32
 ```
+
+- The Windows runtime files it needs ship beside the program, so there is nothing else to install.
+
+## Use
+
+```js
+const libnut = require('automately-lib-win32');
+
+console.log(libnut.getScreenSize()); // { width: 1920, height: 1080 }
+console.log(libnut.getMousePos()); // { x: 500, y: 500 }
+```
+
+- [index.d.ts](index.d.ts) holds the types of its calls.
+
+## Build and test
+
+```shell
 npm install
-npm run build:release
+npm test
 ```
 
-### Debug build
-
-```
-npm install
-npm run build:debug
-```
+- There is nothing to build: this repo does not hold the source of the program, `build/Release/libnut.node`, which ships in the npm package.
+- The test checks that the program is a Windows one. On Windows it also loads it and lists the open windows. It never moves the mouse and never types.
+- It skips in a clone without the program.
